@@ -1,6 +1,8 @@
 # Página de Inscrição
 
 Página simples de inscrição/registro em HTML/CSS para uso local ou com servidor Apache (XAMPP). Ideal para eventos, newsletters ou protótipos rápidos.
+<img width="1374" height="917" alt="image" src="https://github.com/user-attachments/assets/41324358-d939-4907-aebb-6d5e9e5e3561" />
+
 
 ## Principais recursos
 - Formulário responsivo básico (HTML5 + CSS).
